@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+<head><title>Palimpsest Retail -- Build Three</title></head>
+<body style="font-family: sans-serif; max-width: 640px; margin: 2em auto;">
+  <h1>Palimpsest Retail</h1>
+  <p><em>The Storefront Refresh. New look, new features, same everything underneath.</em></p>
+  <h2>Products</h2>
+  <ul>
+    {% for p in products %}
+    <li><a href="/product/{{ p[0] }}">{{ p[1] }}</a> -- ${{ p[2] }}</li>
+    {% endfor %}
+  </ul>
+  <p>
+    <a href="/search-receipts">Receipt archive search</a> |
+    <a href="/account/update-contact">Account settings</a>
+  </p>
+</body>
+</html>
