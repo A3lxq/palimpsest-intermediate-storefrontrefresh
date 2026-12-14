@@ -16,7 +16,7 @@ users:
     shell: /bin/bash
     lock_passwd: true
     ssh_authorized_keys:
-      - "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEvZ51h3dErBUvQuJG/HzPAKkXIjlM5v5/drdw3X+vgU ctf-instructor-build-key"
+      - "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGj0dZtTXaq3NUU0ZekQzl2Z4tFnBDj227tfn42NnClu ctf-instructor-build-key"
 
 chpasswd:
   expire: false

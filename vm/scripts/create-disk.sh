@@ -8,7 +8,7 @@ cd "$(dirname "$0")/.."
 BASE_IMAGE="images/ubuntu-24.04-server-cloudimg-amd64.img"
 DISK="disks/palimpsest-intermediate-storefrontrefresh.qcow2"
 SEED="seed/seed.img"
-DISK_SIZE="4G"
+DISK_SIZE="10G"
 FORCE=0
 
 for arg in "$@"; do
